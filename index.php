@@ -5,7 +5,7 @@ include "inc/header.php";
 <h1>Produtos</h1>
 <table class="table table-striped table-hover">
     <tr>
-        <th>ID</th>
+        <th>D</th>
         <th>PRODUTO</th>
         <th>QUANTIDADE ATUAL</th>
         <th>PREÇO</th>
